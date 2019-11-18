@@ -1,0 +1,2 @@
+Welcome to the CalculatorReturnValue wiki!
+Update 18/11/2019: Fixed an issue with the calculateAnswer method. case "Add" subtracted instead of adding. case "Subtract" added instead of subtracting. case "Multiply" divided instead of multiplying. case "Divide" multiplied instead of dividing. These issues were fixed.
